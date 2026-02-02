@@ -5,54 +5,66 @@
 
 ```mermaid
 flowchart LR
-    %% מחלימה Actor (Right side - Top)
-    subgraph Patient_Actor[" "]
-        P((מחלימה))
-    end
-
-    %% מחלימה Use Cases
-    subgraph Patient_UseCases["תרחישי שימוש - מחלימה"]
-        UC_P1["ניהול אירועים"]
-        UC_P2["צפייה בהצעות התנדבות למחלימות"]
-        UC_P3["הרשמה תוכן של מרכז"]
-        UC_P4["עליית מוטב במערכת"]
-        UC_P5["שליחה ש.ט. חדש מקוון למתנדב משלים"]
-        UC_P6["ביקורת שני מנהלי תוכן נגמרה"]
-        UC_P7["צפייה בתורים וזימון בהם"]
-        UC_P8["ניהול גאליה והשאלת תמי לתמי"]
-        UC_P9["ניהול מתנדבים"]
-        UC_P10["ניהול טייטל תוכן"]
-        UC_P11["ניהול טופס רשימתי"]
-    end
-
-    %% Admin Actor (Middle)
-    subgraph Admin_Actor[" "]
+    %% ==================== ADMIN SECTION ====================
+    subgraph Admin_Section[" "]
+        direction LR
         A((Admin))
     end
 
-    %% Admin/General Use Cases
-    subgraph General_UseCases["תרחישי שימוש - כללי"]
-        UC_G1["הרשמה"]
-        UC_G2["התחברות"]
-        UC_G3["צפייה באירועים"]
-        UC_G4["הרשמה לאירועים"]
-        UC_G5["תמיכה ויד"]
-        UC_G6["הזמנת תורים"]
-        UC_G7["התעניינות במשרתות"]
-        UC_G8["קבלת עדכונים וחדשות"]
+    subgraph Admin_UseCases["תרחישי שימוש - Admin"]
+        UC_A1(["ניהול אירועים"])
+        UC_A2(["צפייה בהצעות התנדבות למחלימות"])
+        UC_A3(["הרשמה תוכן של מרכז"])
+        UC_A4(["עליית מוטב במערכת"])
+        UC_A5(["שליחת ש.ט חדש מקוון למתנדב משלים"])
+        UC_A6(["ביקורת שני מנהלי תוכן נגמרה"])
+        UC_A7(["צפייה בתורים וזימון בהם"])
+        UC_A8(["ניהול גאליה והשאלת תמי לתמי"])
+        UC_A9(["ניהול מתנדבים"])
+        UC_A10(["ניהול טייטל תוכן"])
+        UC_A11(["ניהול טופס רשימתי"])
     end
 
-    %% מתנדב/ת Actor (Bottom)
-    subgraph Volunteer_Actor[" "]
-        V((מתנדב/ת))
+    subgraph Secondary_Actors[" "]
+        S1((Monday.com))
+        S2((Web DB))
+        S3((WhatsApp API))
+        S4((External Payment System))
     end
 
-    %% Volunteer Use Cases
-    subgraph Volunteer_UseCases["תרחישי שימוש - מתנדב/ת"]
-        UC_V1["מילוי שעות תתנדבות"]
-        UC_V2["עליית שעות לסיימת"]
-        UC_V3["איתותם דרך מינים ותחום"]
+    %% Admin Connections
+    A --- UC_A1
+    A --- UC_A2
+    A --- UC_A3
+    A --- UC_A4
+    A --- UC_A5
+    A --- UC_A6
+    A --- UC_A7
+    A --- UC_A8
+    A --- UC_A9
+    A --- UC_A10
+    A --- UC_A11
+    UC_A1 --- S1
+    UC_A5 --- S2
+
+    %% ==================== מחלימה SECTION ====================
+    subgraph Patient_Section[" "]
+        direction LR
+        P((מחלימה))
     end
+
+    subgraph Patient_UseCases["תרחישי שימוש - מחלימה"]
+        UC_P1(["הרשמה"])
+        UC_P2(["התחברות"])
+        UC_P3(["צפייה באירועים"])
+        UC_P4(["הרשמה לאירועים"])
+        UC_P5(["תמיכה ויד"])
+        UC_P6(["הזמנת תורים"])
+        UC_P7(["התעניינות במשרתות"])
+        UC_P8(["קבלת עדכונים וחדשות"])
+    end
+
+
 
     %% Patient Connections
     P --- UC_P1
@@ -63,27 +75,32 @@ flowchart LR
     P --- UC_P6
     P --- UC_P7
     P --- UC_P8
-    P --- UC_P9
-    P --- UC_P10
-    P --- UC_P11
+    UC_P1 --- S3
+    UC_P8 --- S3
 
-    %% Admin Connections
-    A --- UC_G1
-    A --- UC_G2
-    A --- UC_G3
-    A --- UC_G4
-    A --- UC_G5
-    A --- UC_G6
-    A --- UC_G7
-    A --- UC_G8
+    %% ==================== מתנדב/ת SECTION ====================
+    subgraph Volunteer_Section[" "]
+        direction LR
+        V((מתנדב/ת))
+    end
+
+    subgraph Volunteer_UseCases["תרחישי שימוש - מתנדב/ת"]
+        UC_V1(["מילוי שעות התנדבות"])
+        UC_V2(["עליית שעות לסיימת"])
+        UC_V3(["איתותם דרך מינים ותחום"])
+    end
+
+
 
     %% Volunteer Connections
     V --- UC_V1
     V --- UC_V2
     V --- UC_V3
+    UC_V1 --- S5
 ```
 
 ---
+
 
 # Use-Case Templates
 
