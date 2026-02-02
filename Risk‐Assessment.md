@@ -12,6 +12,6 @@
 
 ## Monitoring & Review
 
-- **Weekly** review of high-risk items  
-- **Monthly** review of medium-risk items  
-- **Immediate** review upon incident occurrence
+- **Weekly** review of high-risk items  (risk codes : TR-01,TR-06)
+- **Monthly** review of medium-risk items  (risk codes : TR-02,TR-03,TR-05,TR-07)
+- **Immediate** review upon incident occurrence (risk codes : TR-04)
