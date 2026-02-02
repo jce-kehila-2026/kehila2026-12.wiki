@@ -12,15 +12,9 @@
 
 * The system shall allow Admin to create/edit/delete events
 
-* The system shall allow מחלימה to view a list of available events
+* The system shall allow מחלימה to register for events or cancel event registration
 
-* The system shall allow מחלימה to register for events
-
-* The system shall allow מחלימה to cancel event registration
-
-* The system shall allow מחלימה to book appointments with volunteers
-
-* The system shall allow מחלימה to cancel appointments
+* The system shall allow מחלימה to book/cancel appointments with volunteers
 
 * The system shall allow Admin to manage volunteer availability
 
@@ -39,4 +33,20 @@
 * The system shall integrate with External Payment System for donations
 
 ## Non-Functional Requirements
+
+* The system shall support both Hebrew and English languages
+
+* The system shall allow users to switch the application language at any time
+
+* The system shall use the organization's logo and color palette
+
+* The interface shall be intuitive, allowing users to navigate and complete tasks without prior training or technical guidance
+
+* Database queries must return results in under 2 seconds to prevent system bottlenecks during peak traffic
+
+* The system must maintain a 99.9% uptime guarantee to ensure users can access services at any time
+
+* The system shall protect all stored data (user profiles, events, messages) using industry-standard security protocols
+
+
 
