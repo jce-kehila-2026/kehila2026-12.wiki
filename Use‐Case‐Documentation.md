@@ -1,5 +1,6 @@
 ## System Actors
 **Primary Actors (Human)**
+
 **Admin (מנהלת עמותה):** The Admin serves as the system's primary manager, responsible for the operational "back-end" of the organization by maintaining workshop schedules through the "Event Management" use case. Beyond basic scheduling, this actor holds the critical responsibility of managing volunteer applications and donor records, while also designing the automated WhatsApp templates and mental health chatbot scripts (ניהול תסריט שיחה) to ensure all automated interactions meet the organization’s professional and sensitive standards.
 
 **Participant (מחלימה):** The Participant is the main beneficiary of the system, interacting with the application to discover and register for recovery workshops (רישום לאירועים) that aid in her healing journey. She manages her own data through the "Personal Area," tracks her participation history, and utilizes the integrated WhatsApp chatbot as a 24/7 tool for conversational mental health support and emotional venting, providing her with immediate accessibility to resources when human staff are unavailable.
