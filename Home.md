@@ -1,5 +1,5 @@
 # <Project Title>
-<Welcome to the official documentation for the She-Na project. Empowering women in recovery through automated support, smart scheduling, and AI-driven emotional care.> 
+Welcome to the official documentation for the She-Na project. Empowering women in recovery through automated support, smart scheduling, and AI-driven emotional care.
 <One line Project Description>
 
 ## Quick Navigation
