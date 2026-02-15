@@ -100,12 +100,12 @@ E4: WhatsApp API fails → confirmation message marked pending.
 E5: Database failure → registration or chat history is not saved.
 **Postconditions:**
 ## User Use cases:
-Registration is saved in the Database.
+* Registration is saved in the Database.
 
-Chatbot conversation is stored for future context.
+* Chatbot conversation is stored for future context.
 
-Participant receives or is queued to receive WhatsApp confirmation.
+* Participant receives or is queued to receive WhatsApp confirmation.
 
-Admin can view updated registration data through Monday.com.
+* Admin can view updated registration data through Monday.com.
 
-Staff can manage workshops and chatbot content through an easy-to-use interface that replaces the old website.
+* Staff can manage workshops and chatbot content through an easy-to-use interface that replaces the old website.
