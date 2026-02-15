@@ -31,19 +31,9 @@ Register for Recovery Workshop and Interact with Web Chatbot
 
 
 **Actors:** 
-Primary Actor:
 
-Participant (מחלימה)
-Admin (מנהלת עמותה)
-Secondary Actors:
-
-Database (בסיס נתונים)
-WhatsApp API
-Monday.com API
-external payment system
 **Preconditions:**
 
--
 **Basic Flow:**
 
 
