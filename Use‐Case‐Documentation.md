@@ -54,7 +54,7 @@
 
 8. The event is added to the survivor’s personal calendar.
 
-** Alternative Flow** : Cancel Event Registration
+**Alternative Flow:**  : Cancel Event Registration
 
 1. The survivor enters her personal calendar or the “My Events” page.
 
