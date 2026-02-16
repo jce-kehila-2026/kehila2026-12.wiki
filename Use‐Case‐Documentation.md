@@ -84,4 +84,70 @@ In the case of a technical issue or system error, a general error message is dis
 1. The registration or cancellation is saved in the database.
 
 2. The survivor’s personal calendar is updated according to the action performed.
+
+
+
+## Use Case 2:
+
+
+**Name:**  Appointment Scheduling
+
+**Brief Description:** The survivor can schedule, update, or cancel an appointment with a psychologist, therapist, or for using the computer room. The system confirms the appointment and updates the personal calendar.
+
+
+**Actors:** Survivors, Database (DB)
+
+**Preconditions:**
+ 
+• The survivor is logged into her personal area.
+
+• Available appointment slots exist in the system.
+
+**Basic Flow:** 
+1. The survivor enters the “Appointment Scheduling” page.
+
+2. The system displays available appointment types (psychologist, therapist, computer room).
+
+3. The survivor selects the appointment type, date, and time.
+
+4. The survivor confirms the appointment.
+
+5. The system saves the appointment and displays a confirmation message via WhatsApp.
+
+6. The appointment is added to the survivor’s personal calendar.
+
+**Alternative Flow:** 
+• Cancel Appointment:
+
+1. The survivor enters her personal calendar.
+
+2. She selects an existing appointment.
+
+3. She clicks “Cancel Appointment.”
+
+4. The system cancels the appointment and updates the calendar.
+
+• Update Appointment:
+
+1. The survivor selects an existing appointment.
+
+2. She chooses a new date or time.
+
+3. The system updates the appointment and displays a confirmation.
+
+**Exception Flows:**
+
+• Selected Date Unavailable:
+If no availability exists for the selected date or time, the system displays an appropriate message to the user.
+
+• Attempt to Cancel a Past Appointment:
+If the survivor attempts to cancel an appointment that has already taken place, the system displays an error message and prevents the cancellation.
+
+• System Failure:
+In case of a technical issue or general system error, a general error message is displayed to the user
+
+**Postconditions:**
+1. The appointment is successfully saved, updated, or canceled.
+
+2. The personal calendar is updated accordingly.
 ## User Use cases:
