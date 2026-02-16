@@ -151,131 +151,6 @@ In case of a technical issue or general system error, a general error message is
 
 2. The personal calendar is updated accordingly.
 
-## Use Case 1:
-
-
-**Name:**  Event Registration
-
-**Brief Description:** The survivor can register for events available on the website, view event details, and cancel registration for events she has already registered for. The events appear and are updated in her personal calendar.
-
-
-**Actors:** Survivors
-
-**Preconditions:**
- 
-• The survivor is logged into her personal area.
-
- • There is an event open for registration that has not yet reached the maximum number of participants.
-
-**Basic Flow:** 
-1. The survivor enters the “Available Events” page.
-
-2. The system displays a list of available events.
-
-3. The survivor selects an event and views its details.
-
-4. The survivor clicks the “Register for Event” button.
-
-5. The system checks availability and verifies that the survivor is not already registered.
-
-6. The system registers the survivor for the event.
-
-7. The system displays a confirmation message.
-
-8. The event is added to the survivor’s personal calendar.
-
-**Alternative Flow:**   Cancel Event Registration
-
-1. The survivor enters her personal calendar or the “My Events” page.
-
-2. The survivor selects an event she is registered for.
-
-3. The survivor clicks “Cancel Registration.”
-
-4. The system removes the registration and updates the personal calendar.
-
-
-**Exception Flows:**
-
-• Event is Full
-If the event has reached the maximum number of participants, the system displays a message indicating that no spots are available.
-
-• Survivor Already Registered
-If the survivor attempts to register for an event she is already registered for, the system displays an appropriate message and prevents duplicate registration.
-
-• Attempt to Cancel an Event That Has Already Started
-If the survivor attempts to cancel registration for an event that has already started, the system displays an error message and prevents the cancellation.
-
-• System Failure
-In the case of a technical issue or system error, a general error message is displayed to the user.
-
-**Postconditions:**
-1. The registration or cancellation is saved in the database.
-
-2. The survivor’s personal calendar is updated according to the action performed.
-
-## Use Case 1:
-
-
-**Name:**  Event Registration
-
-**Brief Description:** The survivor can register for events available on the website, view event details, and cancel registration for events she has already registered for. The events appear and are updated in her personal calendar.
-
-
-**Actors:** Survivors
-
-**Preconditions:**
- 
-• The survivor is logged into her personal area.
-
- • There is an event open for registration that has not yet reached the maximum number of participants.
-
-**Basic Flow:** 
-1. The survivor enters the “Available Events” page.
-
-2. The system displays a list of available events.
-
-3. The survivor selects an event and views its details.
-
-4. The survivor clicks the “Register for Event” button.
-
-5. The system checks availability and verifies that the survivor is not already registered.
-
-6. The system registers the survivor for the event.
-
-7. The system displays a confirmation message.
-
-8. The event is added to the survivor’s personal calendar.
-
-**Alternative Flow:**   Cancel Event Registration
-
-1. The survivor enters her personal calendar or the “My Events” page.
-
-2. The survivor selects an event she is registered for.
-
-3. The survivor clicks “Cancel Registration.”
-
-4. The system removes the registration and updates the personal calendar.
-
-
-**Exception Flows:**
-
-• Event is Full
-If the event has reached the maximum number of participants, the system displays a message indicating that no spots are available.
-
-• Survivor Already Registered
-If the survivor attempts to register for an event she is already registered for, the system displays an appropriate message and prevents duplicate registration.
-
-• Attempt to Cancel an Event That Has Already Started
-If the survivor attempts to cancel registration for an event that has already started, the system displays an error message and prevents the cancellation.
-
-• System Failure
-In the case of a technical issue or system error, a general error message is displayed to the user.
-
-**Postconditions:**
-1. The registration or cancellation is saved in the database.
-
-2. The survivor’s personal calendar is updated according to the action performed.
 
 ## Use Case 3:
 
@@ -304,20 +179,8 @@ In the case of a technical issue or system error, a general error message is dis
 5. The survivor selects a suggestion or types a free-text message.
 
 6. The chatbot processes the request and returns a supportive response with practical suggestions.
+7. The survivor may continue the conversation or close the chat window.
 
-1. The survivor may continue the conversation or close the chat window.The survivor clicks the button to open the chat.
-
-2. The system opens the chat window and displays a fixed avatar.
-
-3. The system displays a welcome message explaining the chatbot’s role.
-
-4. The system presents ready-made conversation suggestions (e.g., preparing for a doctor’s visit, recommended questions).
-
-5. The survivor selects a suggestion or types a free-text message.
-
-6. The chatbot processes the request and returns a supportive response with practical suggestions.
-
-7. The survivor may continue the conversation or close the chat window.ر
 
 **Alternative Flow:**  
 • Selecting a Ready-Made Suggestion:
