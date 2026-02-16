@@ -203,4 +203,66 @@ In case of an unusual or urgent request, the chatbot displays a general message 
 1. The survivor receives general support, suggestions, or tools for organizing her thoughts.
 
 2. No sensitive personal information from the conversation is stored (in accordance with the privacy policy).
+
+## Use Case 4:
+
+
+**Name:** Event Management
+
+**Brief Description:** The system administrator (Admin) manages all events in the system, including creating, updating, and deleting events. All events are stored in the database and displayed to users in their personal area.
+
+**Actors:** System Administrator (Admin), Monday System, Database (DB)
+
+**Preconditions:**
+ 
+• The administrator is logged into the system with management privileges.
+
+• The database is active and available.
+
+**Basic Flow:** 
+1. The administrator enters the “Event Management” page.
+
+2. The system displays a list of existing events.
+
+3. The administrator selects the option “Add New Event.”
+
+4. The administrator enters event details (name, date, time, location, description, etc.).
+
+5. The administrator confirms the creation of the event.
+
+6. The system saves the event in the database.
+
+7. The event appears in the list of available events for users.
+
+**Alternative Flow:** 
+• Update Event:
+
+1. The administrator selects an existing event.
+
+2. The administrator updates the event details.
+
+3. The system saves the changes in the database.
+
+• Delete Event:
+
+1. The administrator selects an existing event.
+
+2. The administrator confirms deletion of the event.
+
+3. The system removes the event from the database and from users’ view.
+
+**Exception Flows:**
+
+• Missing or Invalid Data:
+If invalid or incomplete data is entered, the system displays an error message and does not save the event.
+
+• Database Failure:
+In case of a technical issue, the system displays a general error message.
+
+**Postconditions:**
+1. The event is successfully saved, updated, or deleted in the database.
+
+2. The list of events available to users is updated accordingly.
+
+
 ## User Use cases:
