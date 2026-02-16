@@ -33,7 +33,8 @@
 **Actors:** Survivors
 
 **Preconditions:**
- • The survivor is logged into her personal area.
+ 
+• The survivor is logged into her personal area.
 
  • There is an event open for registration that has not yet reached the maximum number of participants.
 
@@ -54,7 +55,7 @@
 
 8. The event is added to the survivor’s personal calendar.
 
-**Alternative Flow:**  : Cancel Event Registration
+**Alternative Flow:**   Cancel Event Registration
 
 1. The survivor enters her personal calendar or the “My Events” page.
 
@@ -66,6 +67,7 @@
 
 
 **Exception Flows:**
+
 • Event is Full
 If the event has reached the maximum number of participants, the system displays a message indicating that no spots are available.
 
