@@ -264,5 +264,54 @@ In case of a technical issue, the system displays a general error message.
 
 2. The list of events available to users is updated accordingly.
 
+## Use Case 5:
+
+
+**Name:** Membership Application Form Submission
+
+**Brief Description:** Any person who wishes to join the organization as a volunteer or therapist fills out a membership application form on the website. The data is stored in the database and forwarded for review and approval by the system administrator.
+
+**Actors:** Donor/Volunteer, Database (DB)
+
+**Preconditions:**
+ 
+• The user is on the organization’s website.
+
+• The membership application form is available for completion.
+
+**Basic Flow:** 
+1.The user selects the option “Join the Organization.”
+
+2. The system displays the membership application form.
+
+3. The user selects the type of application (Volunteer / Therapist).
+
+4. The user fills in the required personal and professional details.
+
+5. The user confirms submission of the form.
+
+6. The system saves the data in the database.
+
+7. The system displays a confirmation message acknowledging receipt of the application.
+
+**Alternative Flow:** 
+• Edit Form Before Submission:
+
+The user returns to edit the information before submitting the form.
+
+**Exception Flows:**
+
+• Missing Required Fields:
+If the form is incomplete, the system displays a message requesting completion of the required fields.
+
+• Invalid Data:
+If incorrect data is entered, the system displays an error message.
+
+• Technical Failure:
+In case of a system malfunction, a general error message is displayed.
+**Postconditions:**
+1. The membership application form is saved in the database.
+
+2. The application is forwarded to the system administrator for review and approval.
 
 ## User Use cases:
