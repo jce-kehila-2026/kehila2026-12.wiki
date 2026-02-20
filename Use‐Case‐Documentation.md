@@ -20,9 +20,9 @@
 
 <img width="1514" height="1500" alt="image" src="https://github.com/user-attachments/assets/bae53f86-3f1d-4a7e-ab62-4ca268f7cb82" />
 
-# Use-Case Templates
+# Use-Case Templates:
 
-## Use Case 1:
+--------------------------------------------------------- ## Use Case 1: ---------------------------------------------------------------------
 
 
 **Name:**  Event Registration
@@ -85,9 +85,7 @@ In the case of a technical issue or system error, a general error message is dis
 
 2. The survivor’s personal calendar is updated according to the action performed.
 
-
-
-## Use Case 2:
+--------------------------------------------------------- ## Use Case 2: ---------------------------------------------------------------------
 
 
 **Name:**  Appointment Scheduling
@@ -151,8 +149,7 @@ In case of a technical issue or general system error, a general error message is
 
 2. The personal calendar is updated accordingly.
 
-
-## Use Case 3:
+--------------------------------------------------------- ## Use Case 3: ---------------------------------------------------------------------
 
 
 **Name:**  Chatbot Conversation
@@ -204,7 +201,7 @@ In case of an unusual or urgent request, the chatbot displays a general message 
 
 2. No sensitive personal information from the conversation is stored (in accordance with the privacy policy).
 
-## Use Case 4:
+--------------------------------------------------------- ## Use Case 4: ---------------------------------------------------------------------
 
 
 **Name:** Event Management
@@ -264,7 +261,7 @@ In case of a technical issue, the system displays a general error message.
 
 2. The list of events available to users is updated accordingly.
 
-## Use Case 5:
+--------------------------------------------------------- ## Use Case 5: ---------------------------------------------------------------------
 
 
 **Name:** Membership Application Form Submission
