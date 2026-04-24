@@ -36,6 +36,18 @@ The Domain Layer contains the core business rules and logic that control how the
 The Data Layer is responsible for storing and managing all system data. It ensures data persistence and efficient retrieval across the application.
 
 
+## Key Components
+
+The following table summarizes the key components across all system layers:
+
+| Layer | Components |
+|------|-----------|
+| UI Layer | Splash screen, Sign in, Sign up, Info, Donations, Contact us, User home, Personal data, Chatbot, Requests, Preferences, Admin dashboard, Manage users, Manage donations, Manage requests, Manage content, Super admin dashboard, Manage admins, Permissions, System settings, WhatsApp templates, Notification templates |
+| Application Layer | Login flow, Registration flow, Role-based redirection, Profile update flow, Chatbot flow, Request workflow, Donation workflow, Admin dashboard loading, User management flow, Admin management flow, Permission assignment flow, Settings update flow, Notification sending flow |
+| Domain Layer | User role rules, Access control rules, Authentication rules, Profile validation rules, Request rules, Donation rules, Contact form rules, Chatbot rules, Admin privilege rules, Super admin privilege rules, Permission rules, System settings rules, Notification rules, Data integrity rules |
+| Data Layer | Users, Requests, Appointments, Donations, Messages, Admins & Permissions, Content, Notifications |
+
+
 # Presentation Layer
 
 The Presentation Layer manages all user interactions. It displays pages, captures user input, and shows feedback or errors.
