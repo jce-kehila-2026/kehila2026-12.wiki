@@ -16,7 +16,7 @@ This separation improves system organization, maintainability, and scalability.
 
 The UI Layer represents all user-facing screens and interfaces. It allows users and administrators to interact with the system and perform actions.
 
-<img width="400" height="400" alt="WhatsApp Image 2026-04-24 at 3 00 59 PM (1)" src="https://github.com/user-attachments/assets/e06fccdf-af38-42e6-b842-0e4a37dd2314" />
+<img width="600" height="400" alt="WhatsApp Image 2026-04-24 at 3 00 59 PM (1)" src="https://github.com/user-attachments/assets/e06fccdf-af38-42e6-b842-0e4a37dd2314" />
 
 ## Application Layer (Flows / Use Cases)
 
