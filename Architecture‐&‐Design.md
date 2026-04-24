@@ -48,20 +48,6 @@ The following table summarizes the key components across all system layers:
 | Data Layer | Users, Requests, Appointments, Donations, Messages, Admins & Permissions, Content, Notifications |
 
 
-# Presentation Layer
-
-The Presentation Layer manages all user interactions. It displays pages, captures user input, and shows feedback or errors.
-
-## Key Components:
-
-<br>
-
-# Data Layer
-
-The Data Layer stores and retrieves all system data and manages media uploads.
-
-## Key Components:
-
 ---
 
 ---
