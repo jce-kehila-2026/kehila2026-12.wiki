@@ -52,5 +52,17 @@ The following table summarizes the key components across all system layers:
 | Data Layer | Users, Requests, Appointments, Donations, Messages, Admins & Permissions, Content, Notifications |
 
 ## Design
+The system is centered around the User entity, which is extended into two main roles: Admin and Participant.
+The Admin is responsible for managing system content, including workshops and chatbot scripts. Each admin can manage multiple workshops and chatbot rules.
+The Participant represents the main user of the system and interacts with different features such as registering for workshops, receiving notifications, and communicating with the chatbot. A participant can have multiple registrations, chatbot messages, and notifications.
+The Workshop class represents the core service offered by the organization. The relationship between Participant and Workshop is managed through the Registration class, which tracks user participation and status.
+
+The chatbot functionality is divided into two parts:
+ChatbotScript, which defines the predefined responses managed by the admin
+ChatbotHistory, which stores the actual conversation between the participant and the chatbot
+
+The Notification class represents messages sent to participants, such as confirmations and reminders.
+Overall, the design separates responsibilities between user roles, system operations, and communication features, providing a clear and maintainable structure.
+
 <img width="1455" height="500" alt="image" src="https://github.com/user-attachments/assets/3696b268-d667-4af8-9a2d-20f3830f3036" />
 ---
