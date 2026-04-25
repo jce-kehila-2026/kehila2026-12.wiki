@@ -22,7 +22,7 @@ The UI Layer represents all user-facing screens and interfaces. It allows users 
 
 The Application Layer manages system workflows and coordinates actions between the UI and business logic.
 
-<img width="600" height="400" alt="WhatsApp Image 2026-04-24 at 1 32 48 PM (1)" src="https://github.com/user-attachments/assets/22074227-3a4f-4418-b316-3574bf7029fe" />
+<img width="600" height="400" alt="WhatsApp Image 2026-04-25 at 2 26 28 PM" src="https://github.com/user-attachments/assets/6294d1ea-e3d1-4330-92ab-c0d0522b2a6e" />
 
 
 ## Domain Layer (Business Logic & Rules)
