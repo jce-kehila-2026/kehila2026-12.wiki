@@ -51,7 +51,8 @@ The following table summarizes the key components across all system layers:
 | Domain Layer | User role rules, Access control rules, Authentication rules, Profile validation rules, Request rules, Donation rules, Contact form rules, Chatbot rules, Admin privilege rules, Super admin privilege rules, Permission rules, System settings rules, Notification rules, Data integrity rules |
 | Data Layer | Users, Requests, Appointments, Donations, Messages, Admins & Permissions, Content, Notifications |
 
-
+## Data Layer
+<img width="6000" height="3375" alt="User" src="https://github.com/user-attachments/assets/56584a53-58fe-4864-b699-14c244e98b26" />
 ---
 
 ---
