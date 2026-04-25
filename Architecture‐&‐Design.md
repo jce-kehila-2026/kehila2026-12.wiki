@@ -29,7 +29,8 @@ The Application Layer manages system workflows and coordinates actions between t
 
 The Domain Layer contains the core business rules and logic that control how the system behaves.
 
-<img width="600" height="400" alt="WhatsApp Image 2026-04-24 at 1 32 48 PM (2)" src="https://github.com/user-attachments/assets/4b33427b-9c2f-4a19-a2c5-7bbc8e0b3c51" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-04-25 at 2 28 58 PM" src="https://github.com/user-attachments/assets/9baa97b6-fc42-47dc-b025-a1b896aad96e" />
+
 
 ## Data Layer
 
