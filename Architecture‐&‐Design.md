@@ -52,6 +52,6 @@ The following table summarizes the key components across all system layers:
 | Data Layer | Users, Requests, Appointments, Donations, Messages, Admins & Permissions, Content, Notifications |
 
 ## Data Layer
-<img width="2625" height="1313" alt="User" src="https://github.com/user-attachments/assets/2884fa99-f3e5-4e1b-bcfb-791447eb5197" />---
+<img width="1000" height="500" alt="User" src="https://github.com/user-attachments/assets/2884fa99-f3e5-4e1b-bcfb-791447eb5197" />---
 
 ---
