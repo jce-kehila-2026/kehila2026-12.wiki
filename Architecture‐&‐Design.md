@@ -36,7 +36,7 @@ The Domain Layer contains the core business rules and logic that control how the
 The Data Layer is responsible for storing and managing all system data. It ensures data persistence and efficient retrieval across the application.
 
 
-<img width="1400" height="1000" alt="WhatsApp Image 2026-04-25 at 2 28 57 PM" src="https://github.com/user-attachments/assets/ceb486ad-97ae-4521-b9d7-f1d0ffaa409f" />
+<img width="1000" height="500" alt="WhatsApp Image 2026-04-25 at 2 28 57 PM" src="https://github.com/user-attachments/assets/ceb486ad-97ae-4521-b9d7-f1d0ffaa409f" />
 
 
 ## Key Components
