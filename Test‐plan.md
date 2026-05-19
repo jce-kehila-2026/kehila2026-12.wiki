@@ -2,4 +2,4 @@
 
 | Test ID | Test description                          | Pre-Condition               | Test Steps                                                                                                             | Test Data                 | Expected Results                                         | Actual Results | Pass / Fail |
 |---------|-------------------------------------------|-----------------------------|------------------------------------------------------------------------------------------------------------------------|---------------------------|---------------------------------------------------------|----------------|-------------|
- TC-006
+| TC-006 | Register participant for an available event | Participant user is already signed in; at least one published event has remaining capacity. | 1. Open `/events`.<br>2. Locate an event with available spots.<br>3. Click Register Now. | Event with capacity greater than current registration count. | Button shows a loading state, then the event becomes marked as Registered. Registration count increases by 1. Registration document is created for the current user. | TBD | TBD |
