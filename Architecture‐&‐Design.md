@@ -111,7 +111,6 @@ The Data Layer is responsible for storing and managing all system data. It ensur
 
 ## Class Diagram (Data Model)
 
-The diagram below uses the **same entity names** as the table schema above. It renders directly in the GitHub wiki; a high-resolution image (`class_diagram.png`) is committed alongside this page as a fallback.
 
 ```mermaid
 classDiagram
