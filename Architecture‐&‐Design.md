@@ -32,21 +32,6 @@ flowchart TD
     A -- "6. returns response / view model" --> U
 ```
 
-### Worked example — "Participant registers for a workshop"
-
-This single use case shows data crossing all four layers and coming back:
-
-| Step | Layer | What happens |
-|------|-------|--------------|
-| 1 | **UI** | Participant taps **Register** on the *Requests* / workshop screen. |
-| 2 | **Application** | The **Registration flow** receives the action and coordinates the steps below. |
-| 3 | **Domain** | The **Access Control Module** confirms the user is an authenticated Participant; the **Business Logic Module** checks the workshop has not reached `maxCapacity` and the participant is not already registered. |
-| 4 | **Data** | A new `Registration` row is written and the record is queued for **Monday.com sync**. |
-| 5 | **Domain → Application** | The success result (and any rule failure, e.g. *"workshop full"*) is passed back up. |
-| 6 | **Application → UI** | The **Notification sending flow** triggers a WhatsApp confirmation, and the UI shows a success or error message. |
-
-Because the capacity rule lives in the Domain Layer, it is enforced identically whether registration is triggered from the user screen, the admin dashboard, or an automated sync — there is one source of truth.
-
 ---
 
 ## UI Layer (Client / Screens)
@@ -98,37 +83,13 @@ Governs *data correctness*.
 - Contact / form validation rules
 - Data integrity rules (referential integrity, constraints, sync consistency)
 
-### Consolidation map (14 → 3)
-
-The previous design listed 14 separate rule modules. They map onto the three modules above as follows, with no loss of coverage:
-
-| Previous rule module | Consolidated into |
-|----------------------|-------------------|
-| User role rules | Access Control & Authorization |
-| Access control rules | Access Control & Authorization |
-| Authentication rules | Access Control & Authorization |
-| Permission rules | Access Control & Authorization |
-| Admin privilege rules | Access Control & Authorization |
-| Super admin privilege rules | Access Control & Authorization |
-| Request rules | Business Logic |
-| Donation rules | Business Logic |
-| Chatbot rules | Business Logic |
-| Notification rules | Business Logic |
-| System settings rules | Business Logic |
-| Profile validation rules | Validation & Integrity |
-| Contact form rules | Validation & Integrity |
-| Data integrity rules | Validation & Integrity |
-
 ---
 
 ## Data Layer
 
 The Data Layer is responsible for storing and managing all system data. It ensures data persistence and efficient retrieval across the application, and synchronizes selected records with **Monday.com**.
 
-> **Naming note (single source of truth):** The data model uses **one consistent set of entity names** across both the table schema below and the class diagram. Key decisions:
-> - Workshop participation is always called **`Registration`** (the older "Appointments / Sessions" table has been renamed). A 1-on-1 session versus a group workshop is distinguished by the `type` field on `Workshop`, not by a separate entity.
-> - **`Request`** means a **participant's service / support request** to the organization (not a volunteer application) and now appears in *both* models.
-> - **`Admin`** is a single entity; `permissions` is an attribute on it (there is no separate "Permissions" table).
+
 
 ### Table schema
 
@@ -165,16 +126,19 @@ classDiagram
         +String phone
         +String role
     }
+
     class Admin {
         +String adminID
         +String permissions
     }
+
     class Participant {
         +String participantID
         +Boolean whatsAppSubscribed
         +String emergencyNumber
         +String type
     }
+
     class Workshop {
         +String workshopID
         +String name
@@ -182,14 +146,17 @@ classDiagram
         +String duration
         +int maxCapacity
         +String location
+        +String type
     }
+
     class Registration {
         +String registrationID
         +String participantID
         +String workshopID
         +String status
-        +Date registrationDate
+        +DateTime registrationDate
     }
+
     class Request {
         +String requestID
         +String participantID
@@ -197,14 +164,15 @@ classDiagram
         +String status
         +DateTime date
     }
+
     class Donation {
         +String donationID
-        +String participantID
         +Decimal amount
         +String donorName
         +Date date
         +String paymentMethod
     }
+
     class ChatbotScript {
         +String scriptID
         +String promptContent
@@ -212,12 +180,14 @@ classDiagram
         +String trigger
         +String lastModifiedBy
     }
+
     class ChatbotHistory {
         +String chatID
         +String participantID
         +String messageContent
         +DateTime timestamp
     }
+
     class Notification {
         +String messageID
         +String participantID
@@ -226,6 +196,7 @@ classDiagram
         +DateTime date
         +String deliveryStatus
     }
+
     class MondaySyncData {
         +String recordID
         +String entityType
@@ -238,17 +209,19 @@ classDiagram
 
     Admin "1" --> "0..*" Workshop : manages
     Admin "1" --> "0..*" ChatbotScript : maintains
+
     Participant "1" --> "0..*" Registration : makes
     Workshop "1" --> "0..*" Registration : has
+
     Participant "1" --> "0..*" Request : submits
     Participant "1" --> "0..*" Donation : makes
     Participant "1" --> "0..*" ChatbotHistory : has
     Participant "1" --> "0..*" Notification : receives
+
     Registration ..> MondaySyncData : syncs
     Donation ..> MondaySyncData : syncs
 ```
 
-![Shena Class Diagram](class_diagram.png)
 
 ### Entity traceability (table schema ⇄ class diagram)
 
