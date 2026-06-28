@@ -171,19 +171,24 @@ classDiagram
 
 This mapping guarantees that every entity can be traced consistently across both artifacts.
 
+## Entity traceability (table schema ⇄ class diagram)
+
+This mapping guarantees that every entity can be traced consistently across both artifacts.
+
 | Table schema entity | Class | Notes |
 |---------------------|-------|-------|
-| User | `User` (abstract) | Base entity for all accounts |
-| Admin | `Admin` | Extends `User`; `permissions` is an attribute (no separate table) |
-| Participant | `Participant` | Extends `User` |
-| Workshop | `Workshop` | Core service; `type` distinguishes group vs. 1-on-1 |
-| Registration *(was "Appointments / Sessions")* | `Registration` | Join between Participant and Workshop |
-| Request | `Request` | Participant service/support request — now present in both models |
-| Donation | `Donation` | `participantID` nullable for anonymous donations |
-| ChatbotScript | `ChatbotScript` | Admin-defined responses |
-| ChatbotHistory | `ChatbotHistory` | Stored conversations |
-| Notification | `Notification` | WhatsApp / in-app messages |
-| MondaySyncData | `MondaySyncData` | External sync tracking |
+| User | `User` (abstract) | Base entity for all user accounts. |
+| Admin | `Admin` | Extends `User` and manages system content, users, events, and appointments. |
+| Participant | `Participant` | Extends `User` and represents the main application user. |
+| Workshop | `Workshop` | Core service entity representing workshops and events. |
+| Registration | `Registration` | Stores participant registrations for workshops and events. |
+| Request | `Request` | Stores participant service and support requests. |
+| Donation | `Donation` | Stores donation information submitted through the website. |
+| Appointment | `Appointment` | Stores participant appointments managed by administrators. |
+| CalendarNote | `CalendarNote` | Stores personal notes linked to participant calendar dates. |
+| CommunityPost | `CommunityPost` | Stores community posts created by participants. |
+| FormSubmission | `FormSubmission` | Stores membership applications and contact form submissions. |
+| Notification | `Notification` | Stores system notifications and reminders for participants. |
 
 ---
 
