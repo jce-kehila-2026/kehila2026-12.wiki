@@ -202,12 +202,12 @@ The following table summarizes the key components across all system layers:
 
 ## Design
 
-The system is centered around the **User** entity, which is extended into two main roles: **Admin** and **Participant**. The Admin is responsible for managing system content, including workshops and chatbot scripts; each admin can manage multiple workshops and chatbot scripts. The Participant is the main user of the system and interacts with features such as registering for workshops, submitting requests, making donations, communicating with the chatbot, and receiving notifications. A participant can have multiple registrations, requests, donations, chatbot messages, and notifications.
+The system is centered around the **User** entity, which is extended into two main roles: **Admin** and **Participant**. The **Admin** is responsible for managing users, workshops, appointments, forms, and other administrative content. The **Participant** is the main user of the system and interacts with features such as registering for workshops and events, booking appointments, submitting requests, making donations, creating personal calendar notes, participating in the community, and receiving notifications.
 
-The **Workshop** class represents the core service offered by the organization. The relationship between Participant and Workshop is managed through the **Registration** class, which tracks each participant's enrolment and status.
+The **Workshop** class represents one of the core services offered by the organization. The relationship between **Participant** and **Workshop** is managed through the **Registration** class, which tracks each participant's registration status.
 
-The chatbot functionality is divided into two parts: **ChatbotScript**, which defines the predefined responses managed by the admin, and **ChatbotHistory**, which stores the actual conversation between the participant and the chatbot.
+The **Appointment** class represents one-on-one meetings scheduled for participants, while the **CalendarNote** class allows participants to manage personal notes associated with specific dates. The **CommunityPost** class stores posts shared by participants within the community, encouraging communication and peer support.
 
-The **Notification** class represents messages sent to participants, such as confirmations and reminders, with their delivery status tracked for WhatsApp integration. The **MondaySyncData** entity records the synchronization state of registrations and donations with Monday.com.
+The **Notification** class represents system messages sent to participants, such as confirmations, reminders, and important updates. The **FormSubmission** class stores membership applications and contact form submissions received through the public website.
 
-Overall, the design separates responsibilities between user roles, system operations, and communication features, providing a clear and maintainable structure.
+Overall, the design separates responsibilities between user roles, business operations, and participant services, providing a modular, maintainable, and scalable architecture.
