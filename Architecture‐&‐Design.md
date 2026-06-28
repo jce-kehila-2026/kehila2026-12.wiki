@@ -7,7 +7,7 @@ Our web application follows a **4-layer architecture**:
 1. **UI Layer** — Client screens and user interfaces
 2. **Application Layer** — Workflows and use cases
 3. **Domain Layer** — Business logic and system rules
-4. **Data Layer** — Database, stored records, and external synchronization (Monday.com)
+4. **Data Layer** — Database and stored application data
 
 This separation improves system organization, maintainability, and scalability. Each layer depends **only on the layer directly beneath it**: the UI calls the Application Layer, the Application Layer applies Domain rules, and the Domain Layer reads from and writes to the Data Layer. A layer never reaches across or upward, which keeps responsibilities isolated and the system easy to change.
 
