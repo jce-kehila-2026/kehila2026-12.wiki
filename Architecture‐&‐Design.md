@@ -194,11 +194,10 @@ The following table summarizes the key components across all system layers:
 
 | Layer | Components |
 |-------|------------|
-| **UI Layer** | Splash screen, Sign in, Sign up, Info, Donations, Contact us, User home, Personal data, Chatbot, Requests, Preferences, Admin dashboard, Manage users, Manage donations, Manage requests, Manage content, Super admin dashboard, Manage admins, Permissions, System settings, WhatsApp templates, Notification templates |
-| **Application Layer** | Login flow, Registration flow, Role-based redirection, Profile update flow, Chatbot flow, Request workflow, Donation workflow, Admin dashboard loading, User management flow, Admin management flow, Permission assignment flow, Settings update flow, Notification sending flow |
-| **Domain Layer** | **Access Control & Authorization Module**, **Business Logic Module**, **Validation & Integrity Module** (see Domain Layer section for the rules consolidated into each) |
-| **Data Layer** | User, Admin, Participant, Workshop, Registration, Request, Donation, ChatbotScript, ChatbotHistory, Notification, MondaySyncData |
-
+| **UI Layer** | Home page, Sign in, Sign up, Info, Donations, Contact us, User home, Profile management, Calendar, Personal notes, Events / Workshops, Appointments, Community, Admin dashboard, Manage users, Manage events, Manage appointments, Forms / Requests |
+| **Application Layer** | Login flow, Registration flow, Role-based redirection, Profile update flow, Admin dashboard loading, Request workflow, Donation workflow, Notification sending flow, User management flow, Event management flow, Appointment management flow, Event registration flow, Calendar workflow, Community workflow, Personal notes workflow |
+| **Domain Layer** | Access Control & Authorization Module, Business Logic Module, Validation & Integrity Module |
+| **Data Layer** | User, Admin, Participant, Workshop, Appointment, Registration, Request, Donation, CalendarNote, CommunityPost, FormSubmission, Notification |
 ---
 
 ## Design
