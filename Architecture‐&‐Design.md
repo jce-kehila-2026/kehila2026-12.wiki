@@ -50,19 +50,19 @@ classDiagram
         +String id
         +String name
         +String email
-        +String password
         +String phone
         +String role
+        +String status
     }
 
     class Admin {
         +String adminID
-        +String permissions
+        +String userID
     }
 
     class Participant {
         +String participantID
-        +Boolean whatsAppSubscribed
+        +String userID
         +String emergencyNumber
         +String type
     }
@@ -75,6 +75,16 @@ classDiagram
         +int maxCapacity
         +String location
         +String type
+        +String status
+    }
+
+    class Appointment {
+        +String appointmentID
+        +String participantID
+        +String providerName
+        +Date date
+        +String startTime
+        +String status
     }
 
     class Registration {
@@ -95,25 +105,37 @@ classDiagram
 
     class Donation {
         +String donationID
+        +String participantID
         +Decimal amount
         +String donorName
         +Date date
         +String paymentMethod
     }
 
-    class ChatbotScript {
-        +String scriptID
-        +String promptContent
-        +String response
-        +String trigger
-        +String lastModifiedBy
+    class CalendarNote {
+        +String noteID
+        +String participantID
+        +String title
+        +String content
+        +Date date
+        +DateTime createdAt
     }
 
-    class ChatbotHistory {
-        +String chatID
-        +String participantID
-        +String messageContent
-        +DateTime timestamp
+    class CommunityPost {
+        +String postID
+        +String authorID
+        +String title
+        +String content
+        +DateTime createdAt
+    }
+
+    class FormSubmission {
+        +String submissionID
+        +String fullName
+        +String email
+        +String phone
+        +String status
+        +DateTime submittedAt
     }
 
     class Notification {
@@ -125,29 +147,22 @@ classDiagram
         +String deliveryStatus
     }
 
-    class MondaySyncData {
-        +String recordID
-        +String entityType
-        +Boolean syncedStatus
-        +DateTime lastSyncDate
-    }
-
     User <|-- Admin
     User <|-- Participant
 
     Admin "1" --> "0..*" Workshop : manages
-    Admin "1" --> "0..*" ChatbotScript : maintains
+    Admin "1" --> "0..*" Appointment : manages
+    Admin "1" --> "0..*" FormSubmission : reviews
 
     Participant "1" --> "0..*" Registration : makes
     Workshop "1" --> "0..*" Registration : has
 
+    Participant "1" --> "0..*" Appointment : books
     Participant "1" --> "0..*" Request : submits
     Participant "1" --> "0..*" Donation : makes
-    Participant "1" --> "0..*" ChatbotHistory : has
+    Participant "1" --> "0..*" CalendarNote : creates
+    Participant "1" --> "0..*" CommunityPost : writes
     Participant "1" --> "0..*" Notification : receives
-
-    Registration ..> MondaySyncData : syncs
-    Donation ..> MondaySyncData : syncs
 ```
 
 
