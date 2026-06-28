@@ -34,7 +34,7 @@ flowchart TD
 
 ---
 
-<img width="631" height="945" alt="image" src="https://github.com/user-attachments/assets/666bef6e-c180-48ef-8eae-c8cd4b06bba2" />
+<img width="1320" height="1659" alt="System_Architecture_Diagram_Updated" src="https://github.com/user-attachments/assets/1b361b00-8c7e-41be-911f-fde94eba5f0e" />
 
 ---
 
