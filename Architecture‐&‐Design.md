@@ -167,10 +167,6 @@ classDiagram
 ```
 
 
-### Entity traceability (table schema ⇄ class diagram)
-
-This mapping guarantees that every entity can be traced consistently across both artifacts.
-
 ## Entity traceability (table schema ⇄ class diagram)
 
 This mapping guarantees that every entity can be traced consistently across both artifacts.
