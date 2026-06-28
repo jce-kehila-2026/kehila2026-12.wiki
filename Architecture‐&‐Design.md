@@ -22,7 +22,7 @@ flowchart TD
     U["UI Layer<br/>(Screens / Client)"]
     A["Application Layer<br/>(Flows / Use Cases)"]
     D["Domain Layer<br/>(Business Rules)"]
-    DB["Data Layer<br/>(Database + Monday.com Sync)"]
+    DB["Data Layer<br/>(Database )"]
 
     U -- "1. user action (e.g. 'Register for workshop')" --> A
     A -- "2. orchestrates the flow, calls rules" --> D
